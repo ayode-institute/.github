@@ -28,6 +28,7 @@ These are working tools, not samples. They run our own delivery pipeline every d
 | [blesbok](https://github.com/ayode-institute/blesbok) | Authenticated model-routing gateway with durable, redacted run records |
 | [sassaby](https://github.com/ayode-institute/sassaby) | A JSON Lines-backed filesystem with atomic writes and content-version checks |
 | [eland](https://github.com/ayode-institute/eland) | Supervision of the execution instances that hold a live claim |
+| [oribi](https://github.com/ayode-institute/oribi) | Reads a registry and reports what it says, as a console table or an interactive board |
 | [nyala](https://github.com/ayode-institute/nyala) | Durable, ordered, leased job execution |
 | [kudu](https://github.com/ayode-institute/kudu) | Auditable long-held leases over named resources |
 | [topi](https://github.com/ayode-institute/topi) | Generic command-line tools for agent hosts |
